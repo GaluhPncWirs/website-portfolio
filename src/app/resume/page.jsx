@@ -92,7 +92,7 @@ export default function Resume() {
                 </li>
                 <li>
                   Implemented Firebase Firestore for CRUD operations and
-                  Firebase Storage for image management.
+                  cloudinary for image management.
                 </li>
                 <li>
                   Developed an admin dashboard to manage registrations,
