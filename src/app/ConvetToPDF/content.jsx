@@ -19,17 +19,17 @@ export default function ConvetToPDF() {
         <div className="print:w-full print:mx-0">
           <div className="print:text-justify print:flex print:flex-col print:text-black print:gap-2">
             <p className="print:leading-relaxed">
-              I am a Web Developer experienced in building modern, responsive,
-              and (UI/UX) oriented user interfaces. with expertise in Javascript
-              and TypeScript programming languages, as well as frameworkers like
-              React.js, Next.js, and Tailwind CSS. I help create fast,
-              functional, and visually appealing web applications.
+              I&apos;m a Web Developer who builds modern, responsive, and
+              user-centered interfaces. I specialize in JavaScript and
+              TypeScript, working with React.js, Next.js, and Tailwind CSS to
+              create web applications that are fast, functional, and visually
+              polished.
             </p>
             <p className="print:leading-relaxed">
-              My main focus is performance, accessibility, and user-friendly
-              design. I have the ability to integrate the latest technologies
-              with efficient design principles to create digital solutions that
-              meet user and business needs.
+              My main focus is performance, accessibility, and intuitive design.
+              I combine modern technologies with clean, efficient design
+              principles to deliver digital solutions that meet both user needs
+              and business goals.
             </p>
             {/* Kamu bisa menyembunyikan paragraf yang kurang krusial di PDF jika terlalu panjang */}
             <p className="print:leading-relaxed">
@@ -126,9 +126,9 @@ export default function ConvetToPDF() {
                   July 2021 - August 2025
                 </h3>
                 <p className="print:font-medium print:text-justify print:text-sm print:leading-relaxed">
-                  During my university years, I delved into programming, web
-                  development, and software engineering as a foundation for a
-                  career in the digital world.
+                  During my college years, I focused on programming, web
+                  development, and various aspects of software engineering as a
+                  foundation for a career in the digital field.
                 </p>
               </div>
             </LayoutTimeLine>
@@ -151,27 +151,37 @@ export default function ConvetToPDF() {
             <LayoutTimeLine>
               <div className="print:text-black">
                 <h2 className="print:font-semibold print:text-lg">
-                  Intern Web Developer - PT. Candra Putra Lestari
+                  Freelance Fullstack Web Developer - LPK Samasamajinzai
                 </h2>
                 <h3 className="print:font-bold print:text-sm print:my-1.5 print:text-blue-700">
-                  February 2024 - May 2024
+                  May 2026 - August 2026
                 </h3>
                 <h4 className="print:mb-2 print:font-medium print:text-slate-600 print:text-xs">
-                  South Cikarang, Bekasi, West Java
+                  Padasuka, kec.cimenyan, kab bandung
                 </h4>
                 <ul className="print:list-disc print:leading-relaxed print:flex print:flex-col print:gap-2 print:text-justify print:list-inside print:text-black print:text-sm">
                   <li>
-                    Developed an innovative company profile website using
-                    Tailwind CSS.
+                    Developed a responsive company profile website using
+                    Next.js, TypeScript, and Tailwind CSS.
                   </li>
                   <li>
-                    Integrated an efficient online registration feature,
-                    increasing user friendly in the registration process.
+                    Built a multi-step online registration system for
+                    applicants.
                   </li>
                   <li>
-                    Designed a responsive website that increased registrations
-                    by 30% and user satisfaction by 40% within the first three
-                    months.
+                    Implemented Firebase Firestore for CRUD operations and
+                    cloudinary for image management.
+                  </li>
+                  <li>
+                    Applied React Hook Form and Zod for robust form validation.
+                  </li>
+                  <li>
+                    Optimized performance using SSR, ISR, useMemo, and efficient
+                    Firestore queries.
+                  </li>
+                  <li>
+                    Added Indonesian-Japanese multilingual support with
+                    Next-Intl.
                   </li>
                 </ul>
               </div>
@@ -251,8 +261,7 @@ export default function ConvetToPDF() {
           <div className="print:grid print:grid-cols-1 print:gap-6 print:place-items-start">
             {datasProject.map((item) => (
               <div
-                className="
-                   print:w-full print:break-inside-avoid"
+                className=" print:w-full print:break-inside-avoid"
                 key={item.id}
               >
                 {/* Link tetap ada untuk web, tapi kita tambahkan pembungkus div untuk print jika perlu */}
@@ -260,8 +269,7 @@ export default function ConvetToPDF() {
                   <img
                     src={item.source_image}
                     alt={item.alt}
-                    className="
-                       print:h-44 print:w-full print:object-cover print:border print:border-slate-200"
+                    className=" print:h-44 print:w-full print:object-cover print:border print:border-slate-200"
                     loading="eager"
                   />
 
@@ -274,10 +282,7 @@ export default function ConvetToPDF() {
                       </span>
                     </h1>
 
-                    <p
-                      className="print:font-medium print:text-justify 
-                          print:text-slate-700 print:text-sm print:mt-1"
-                    >
+                    <p className="print:font-medium print:text-justify print:text-slate-700 print:text-sm print:mt-1">
                       {item.desc_project}
                     </p>
                   </div>

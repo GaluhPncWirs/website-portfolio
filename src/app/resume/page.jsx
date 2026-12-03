@@ -76,7 +76,7 @@ export default function Resume() {
               Freelance Fullstack Web Developer - LPK Samasamajinzai
             </h2>
             <h3 className="font-bold text-[#E3C775] text-sm">
-              May 2026 - Current
+              May 2026 - August 2026
             </h3>
             <h4 className="text-base font-medium text-slate-400">
               Padasuka, kec.cimenyan, kab bandung
