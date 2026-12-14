@@ -115,10 +115,7 @@ export default function Resume() {
               </ul>
             </div>
             <span className="inline-block w-full text-blue-300 hover:underline hover:text-blue-400 text-end">
-              <Link
-                to="https://company-profile-lpk-suenami.vercel.app/id/beranda"
-                target="_blank"
-              >
+              <Link to="https://samasamaschool.com/id/beranda" target="_blank">
                 Here are the example
               </Link>
             </span>
